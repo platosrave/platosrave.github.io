@@ -9,7 +9,47 @@
   <link rel="stylesheet" href="sidebar.css" />
 </head>
 <body class="has-sidebar">
+<style>
+#door-entrance {
+    position: fixed;
+    inset: 0;
+    z-index: 999999;
+    overflow: hidden;
+    pointer-events: none;
+}
 
+#door-entrance img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform-origin: center center;
+    animation: enterDoors 3.5s forwards;
+}
+
+@keyframes enterDoors {
+    0%, 45% {
+        transform: scale(1);
+        opacity: 1;
+    }
+    85% {
+        opacity: 1;
+    }
+    100% {
+        transform: scale(18);
+        opacity: 0;
+    }
+}
+</style>
+
+<div id="door-entrance">
+    <img src="doors.webp.webp" alt="">
+</div>
+
+<script>
+setTimeout(() => {
+    document.getElementById("door-entrance").remove();
+}, 3500);
+</script>
 <aside class="site-sidebar" aria-label="Main navigation">
   <div class="sidebar-title">PLATO'S <em>RAVE</em></div>
   <div class="sidebar-rule"></div>
