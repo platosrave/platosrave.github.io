@@ -23,23 +23,23 @@
     height: 100%;
     object-fit: cover;
     transform-origin: center center;
-    animation: enterDoors 3.5s forwards;
+    animation: enterDoors 5s cubic-bezier(0.4, 0, 0.2, 1) forwards;
 }
 
 @keyframes enterDoors {
-    0%, 45% {
+    0%, 65% {
         transform: scale(1);
         opacity: 1;
     }
     85% {
+        transform: scale(1.5);
         opacity: 1;
     }
     100% {
-        transform: scale(18);
+        transform: scale(3);
         opacity: 0;
     }
-}
-</style>
+}</style>
 
 <div id="door-entrance">
     <img src="doors.webp.webp" alt="">
@@ -48,7 +48,7 @@
 <script>
 setTimeout(() => {
     document.getElementById("door-entrance").remove();
-}, 3500);
+}, 5000);
 </script>
 <aside class="site-sidebar" aria-label="Main navigation">
   <div class="sidebar-title">PLATO'S <em>RAVE</em></div>
